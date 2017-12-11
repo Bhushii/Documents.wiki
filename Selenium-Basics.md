@@ -28,7 +28,7 @@ Element Locators
 1. ID (i) - uniq identifier
 2. Name (ii) - uniq identifier
 3. CSS (iii) - Theme. CSS is faster than xpath
-4. Xpath (iv) - Element position in the webpage; xpath discover on chrome may not be same for other browser
+4. Xpath (iv) - Element position in the webpage; xpath discover on chrome may not be same for other browser. This is due to rendering engine of the browser.
 5. UI - 
 6. Link - for web links
 7. DOM - Document Object Manager - 
