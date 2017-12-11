@@ -27,7 +27,7 @@ have varying number of access points
 Element Locators
 1. ID (i) - uniq identifier
 2. Name (ii) - uniq identifier
-3. CSS (iii) - Theme
+3. CSS (iii) - Theme. CSS is faster than xpath
 4. Xpath (iv) - Element position in the webpage
 5. UI - 
 6. Link - for web links
@@ -35,4 +35,21 @@ Element Locators
 8. Partial Link - for long url where some words are matched
 
 if themes not constant to use xpath
+
+
+F12
+Inspect Element
+
+//html/body/div/table/tbody/tr/td[2]/table/tbody/tr[4]/td/table/tbody/tr/td[2]/table/tbody/tr[5]/td/form/table/tbody/tr[1]/td[2]/input
+xpath=//tbody/tr[1]/td[2]/input
+
+/html/body/div/table/tbody/tr/td[2]/table/tbody/tr[4]/td/table/tbody/tr/td[2]/table/tbody/tr[5]/td/form/table/tbody/tr[2]/td[2]/input
+xpath=//tbody/tr[2]/td[2]/input
+
+/html/body/div/table/tbody/tr/td[2]/table/tbody/tr[4]/td/table/tbody/tr/td[2]/table/tbody/tr[5]/td/form/table/tbody/tr[4]/td/input
+xpath=//tbody/tr[4]/td/input
+
+name=userName
+name=password
+name=login
 
