@@ -22,6 +22,11 @@ b. People
 c. Places
 
 
+Single source for decision
+In memory (faster procesing)
+Self Service (no formal training)
+Collaborative (multi user on same data can work)
+Associative Model
 
 
 
