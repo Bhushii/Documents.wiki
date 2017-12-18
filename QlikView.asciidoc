@@ -28,10 +28,12 @@ c. Self Service (no formal training)
 d. Collaborative (multi user on same data can work)
 e. Associative Model
 
+
+Component
 1. Source Data
 2. Qlik view files- QVW QVD
 3. Controlling data refresh and appl distribution - QlikView publisher
-4. Adminstrating QlikView deployment via QlikView mgmt console (part of QVS)
+4. Administrating QlikView deployment via QlikView mgmt console (part of QVS)
 
 
 
