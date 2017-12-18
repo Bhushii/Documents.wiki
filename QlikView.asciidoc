@@ -51,3 +51,8 @@ Steps for Qlikview -
    c. expression writing
 6. Publish to server
 
+Scripting happens at -
+1. Load level
+2. Expression level
+
+
