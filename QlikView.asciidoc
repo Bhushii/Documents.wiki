@@ -40,4 +40,13 @@ QlikView -
 QlikSense -
 
 
+1. Acquire Source Data
+2. Sinmple ETL if required
+3. Load the data
+4. Validate the data model
+5. Build visualization - 
+   a. selection, 
+   b. option settings, 
+   c. expression writing
+6. Publish to server
 
