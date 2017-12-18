@@ -36,5 +36,8 @@ Component
 4. Administrating QlikView deployment via QlikView mgmt console (part of QVS)
 
 
+QlikView -
+QlikSense -
+
 
 
