@@ -1,8 +1,27 @@
 Power BI
-Tablue
+Tableau
 QlikView
 
 Data Visualization
 
 Analysis
+   Patterns
+   Correlations
+   Anomalies
+   Trends
+   
+-> Decision -> Course of Action
+
+
+Business Data Q are based on 3 things -
+a. Products
+b. People
+c. Places
+
+
+
+
+
+
+
 
