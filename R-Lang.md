@@ -205,7 +205,7 @@ fix(object)	# opens editor to edit the object
 newobject <- edit(object)	# opens editor to edit copy and save as newobject
 factor()	# to convert vector to factor
 dimnames	#which will return the properties of rows and columns for the given data set
-
+data()	#To see the list of pre-loaded data
 
 cbind(object, object, ...)	# combine objects as columns
 rbind(object, object, ...)	# combine objects as rows
