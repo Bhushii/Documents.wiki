@@ -274,12 +274,11 @@ Selecting a portion of the data based on the where/filter
 
 ## # Print the first 2 records
 
-> VehicleDetails[1:2,]
-
-  OwnerId VehicleOwner VehicleType VehicleCount
-1     101         Ravi         car            2
-2     102       Suresh         car            1
-> 
+`> VehicleDetails[1:2,]`
+`OwnerId VehicleOwner VehicleType VehicleCount```
+`1     101         Ravi         car            2```
+`2     102       Suresh         car            1```
+ 
 
 ## # Print the last 3 records
 
