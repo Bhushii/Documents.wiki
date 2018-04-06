@@ -234,9 +234,10 @@ This naming mechanism is called “camelCase” (the uppercase letters form hump
 
 =============================================================
 
-EXERCISE
+# EXERCISE
 
-Selecting a portion of the data based on the where/filter
+## Selecting a portion of the data based on the where/filter
+## Sample Data
 
 	> VehicleDetails
 	  OwnerId VehicleOwner VehicleType VehicleCount
