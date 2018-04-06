@@ -1,11 +1,11 @@
-data()	To see the list of pre-loaded data
-length(data.frame obj)	Returns number of columns in the data.frame object
-nrow(data.frame)	returns number of rows in data.frame 
-	> nrow(myCars)
-	[1] 32
-ncol(data.frame)	returns number of columns in data.frame
-	> ncol(myCars)
-	[1] 11
+* data()	To see the list of pre-loaded data
+* length(data.frame obj)	Returns number of columns in the data.frame object
+* nrow(data.frame)	returns number of rows in data.frame 
+* 	> nrow(myCars)
+* 	[1] 32
+* ncol(data.frame)	returns number of columns in data.frame
+* 	> ncol(myCars)
+* 	[1] 11
 
 
 # SAMPLE DATA
