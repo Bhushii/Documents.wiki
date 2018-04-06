@@ -280,11 +280,12 @@ Selecting a portion of the data based on the where/filter
 
 
 # Print the last 3 records
-		> VehicleDetails[(cnt-2):cnt,]
-		  OwnerId VehicleOwner VehicleType VehicleCount
-		3     103      Karthik        bike            3
-		4     104        Omkar         car            2
-		5     105       Dinesh        bike            1
+	> VehicleDetails[(cnt-2):cnt,]
+	  OwnerId VehicleOwner VehicleType VehicleCount
+	3     103      Karthik        bike            3
+	4     104        Omkar         car            2
+	5     105       Dinesh        bike            1
+
 
 
 
