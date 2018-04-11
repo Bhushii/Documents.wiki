@@ -1,10 +1,10 @@
 
 > MyCars[c(1,10,15),c(2,5,7)]
-                   cyl drat  qsec
-Mazda RX4            6 3.90 16.46
-Merc 280             6 3.92 18.30
-Cadillac Fleetwood   8 2.93 17.98
-> 
+	                   cyl drat  qsec
+	Mazda RX4            6 3.90 16.46
+	Merc 280             6 3.92 18.30
+	Cadillac Fleetwood   8 2.93 17.98
+
 
 Only Gear Column
 	MyCars[,10]
@@ -51,17 +51,10 @@ TYPE CONVERSION
 
 	
 DATE
-	> print (sys.date)
-	Error in print(sys.date) : object 'sys.date' not found
-	> print (Sys.date)
-	Error in print(Sys.date) : object 'Sys.date' not found
-	> print (Sys.Date)
 	function () 
 	as.Date(as.POSIXlt(Sys.time()))
 	<bytecode: 0x000000002b99a068>
 	<environment: namespace:base>
-	> Today=Sys.DAte()
-	Error in Sys.DAte() : could not find function "Sys.DAte"
 	> Today=Sys.Date()
 	> Today
 	[1] "2018-04-07"
@@ -78,7 +71,6 @@ DATE
 	[1] FALSE
 	> Dealine-Today
 	Time difference of 13 days
-
 
 ====================================
 FORMULA
