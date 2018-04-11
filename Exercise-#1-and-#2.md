@@ -119,7 +119,7 @@ Exercise 10
 
 ===================================== Exercise #2 =====================================
 
-Exercise 1 If x <- "Good Morning! ", find out the number of characters in X 
+### Exercise 1 If x <- "Good Morning! ", find out the number of characters in X 
 a. 1 b. 14 c. 13
 	> x = "Good Morning! "
 	> x
@@ -127,7 +127,7 @@ a. 1 b. 14 c. 13
 	> nchar(x)
 	[1] 14
 
-Exercise 2 Consider the character vector x = c("Nature’s", "Best "), how many characters are there in x? a. 12 b. 13 c. 8,5
+### Exercise 2 Consider the character vector x = c("Nature’s", "Best "), how many characters are there in x? a. 12 b. 13 c. 8,5
 	> x = c("Nature’s", "Best ")
 	> nchar(x)
 	[1] 8 5
