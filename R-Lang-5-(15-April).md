@@ -152,10 +152,10 @@ print (paste("Sum of the number", inputno1, "and", inputno2, "is ", inputno1+inp
 }
 
 xxx
-FunctionSum2=function(inputno1=10, inputno2=20){
-if xor(is.numeric(inputno1) & is.numeric(inputno2)){
-return(inputno1+inputno2)}
-}
+`FunctionSum2=function(inputno1=10, inputno2=20){`
+`if xor(is.numeric(inputno1) & is.numeric(inputno2)){`
+`return(inputno1+inputno2)}`
+`}`
 
 
 ## Exmaple from PDF
