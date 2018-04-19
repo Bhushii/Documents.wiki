@@ -296,10 +296,10 @@ myiris[seq(eorodd,nrow(myiris),2),]
 5. Write a function to print last 3 columns of data frame passed
 FunLast3Cols(iris)
 
-`funclast3cols=function(myiris){
-iris[,(ncol(iris)-2):ncol(iris)]
-}
-`
+`funclast3cols=function(myiris){`
+`iris[,(ncol(iris)-2):ncol(iris)]`
+`}`
+
 
 6. Write a function taking 3 arguments and subset the data frame using if 
 
