@@ -239,71 +239,55 @@ x=10
 	[1] "No of columns in iris is 5"
 	> 
 
+=============================================
 
-
-1. Write a function which takes 2 inputs (data + number) and prints that many top rows from given data frame
-funcPrintTopRows(iris,20)
+1. Write a function which takes 2 inputs (data + number) and prints that many top rows from given data frame funcPrintTopRows(iris,20)
 
 	myfunctop20=function(mydatairis,myrows=20){
-	head(mydatairis,myrows)
+	head(mydatairis,myrows) 
 	}
 
+2. Write a function which takes 1 input as dataframe and prints all columns names and data types FuncPrintColInfo(iris)
 
-2. Write a function which takes 1 input as dataframe and prints a;; columns names and data types
-FuncPrintColInfo(iris)
-
-	funcprintcolinfoiris=function(mydatairis,typ){
-	sapply(mydatairis,typ)
+	funcprintcolinfoiris=function(mydatairis,typ){ 
+	sapply(mydatairis,typ) 
 	}
 
 	funcprintcolinfoiris(iris,"class")
 
+3. Write a function to print only even rows of a data frame FunPrintEvenRows(iris)
 
-3. Write a function to print only even rows of a data frame
-FunPrintEvenRows(iris)
-
-	funcprintevenrows= function(myiris){
-	myiris[seq(0,nrow(myiris),2),]
+	funcprintevenrows= function(myiris){ 
+	myiris[seq(0,nrow(myiris),2),] 
 	}
 
-
-	funcprintevenrows= function(myiris,eorodd=1){
-	if (eorodd==0 | eorodd==1){
-	myiris[seq(eorodd,nrow(myiris),2),]
-	} else {print("Enter 0 or 1 only")}
-	}
-
+	funcprintevenrows= function(myiris,eorodd=1){ 
+	if (eorodd==0 | eorodd==1){ 
+	myiris[seq(eorodd,nrow(myiris),2),] } else {
+	print("Enter 0 or 1 only")} }
 
 4. Write a function to print only odd rows of a data frame FunPrintOddRows(iris)
-	
-	funcprintevenrows= function(myiris){
-	myiris[seq(1,nrow(myiris),2),]
+
+	funcprintevenrows= function(myiris){ 
+	myiris[seq(1,nrow(myiris),2),] }
+
+	funcprintevenrows= function(myiris,eorodd=1){ 
+	if (eorodd==0 | eorodd==1){ myiris[seq(eorodd,nrow(myiris),2),] } else {
+	print("Enter 0 or 1 only")} }
+
+5. Write a function to print last 3 columns of data frame passed FunLast3Cols(iris)
+
+	funclast3cols=function(myiris){ 
+	iris[,(ncol(iris)-2):ncol(iris)] 
 	}
 
+6. Write a function taking 3 arguments and subset the data frame using if FunSubSet(iris,"species","setosa") species == setosa FunSubSet(iris,"gear","setosa") => gear ==3
 
-	funcprintevenrows= function(myiris,eorodd=1){
-	if (eorodd==0 | eorodd==1){
-	myiris[seq(eorodd,nrow(myiris),2),]
-	} else {print("Enter 0 or 1 only")}
+	funcsubset=function(myiris,colname,filtervalue){ 
+	myiris[(myiris$colname)==filtervalue,] 
 	}
 
-
-5. Write a function to print last 3 columns of data frame passed
-FunLast3Cols(iris)
-
-	funclast3cols=function(myiris){
-	iris[,(ncol(iris)-2):ncol(iris)]
+	funcsubset=function(myiris,filtervalue){ 
+	myiris[myiris$Species==filtervalue,] 
 	}
 
-
-6. Write a function taking 3 arguments and subset the data frame using if 
-	FunSubSet(iris,"species","setosa") species == setosa
-	FunSubSet(iris,"gear","setosa") => gear ==3
-
-	funcsubset=function(myiris,colname,filtervalue){
-	myiris[(myiris$colname)==filtervalue,]
-	}
-
-	funcsubset=function(myiris,filtervalue){
-	myiris[myiris$Species==filtervalue,]
-	}
