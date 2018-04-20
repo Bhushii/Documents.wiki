@@ -2,46 +2,40 @@ ANSWER:
 https://www.r-exercises.com/2015/12/28/factor-exercises-solutions/
 
 
-Exercise 1
-If x = c(1, 2, 3, 3, 5, 3, 2, 4, NA), what are the levels of
-factor(x)?
+### Exercise 1
+### If x = c(1, 2, 3, 3, 5, 3, 2, 4, NA), what are the levels of
+### factor(x)?
 a. 1, 2, 3, 4, 5
 b. NA
 c. 1, 2, 3, 4, 5, NA
 
-> x=factor(x)
-> x
-[1] 1    2    3    3    5    3    2    4    <NA>
-Levels: 1 2 3 4 5
+    > x=factor(x)
+    > x
+    [1] 1    2    3    3    5    3    2    4    <NA>
+    Levels: 1 2 3 4 5
 
 
-Exercise 2
-Let x <- c(11, 22, 47, 47, 11, 47, 11). If an R expression factor(x, levels=c(11, 22, 47), ordered=TRUE) is executed,
-what will be the 4th element in the output?
+### Exercise 2 Let x <- c(11, 22, 47, 47, 11, 47, 11). If an R expression factor(x, levels=c(11, 22, 47), ordered=TRUE) is executed, what will be the 4th element in the output?
 a. 11
 b. 22
 c. 47
 
-> x <- c(11, 22, 47, 47, 11, 47, 11)
-> x
-[1] 11 22 47 47 11 47 11
-> factor(x, levels=c(11, 22, 47), ordered=TRUE)
-[1] 11 22 47 47 11 47 11
-Levels: 11 < 22 < 47
+    > x <- c(11, 22, 47, 47, 11, 47, 11)
+    > x
+    [1] 11 22 47 47 11 47 11
+    > factor(x, levels=c(11, 22, 47), ordered=TRUE)
+    [1] 11 22 47 47 11 47 11
+    Levels: 11 < 22 < 47
 
 
 
-Exercise 3
-If z <- c("p", "a" , "g", "t", "b"), then which of the following R expressions will replace the third element in z
-with "b".
+### Exercise 3 If z <- c("p", "a" , "g", "t", "b"), then which of the following R expressions will replace the third element in z with "b".
 a. factor(z[3]) <- "b"
 b. levels(z[3]) <- "b"
 c. z[3] <- "b"
-Answer is C
+    Answer is C
 
-Exercise 4
-If z <- factor(c("p", "q", "p", "r", "q")) and levels of z are "p", "q" ,"r", 
-write an R expression that will change the level "p" to "w" so that z is equal to: "w", "q" , "w", "r" ,
+### Exercise 4 If z <- factor(c("p", "q", "p", "r", "q")) and levels of z are "p", "q" ,"r", write an R expression that will change the level "p" to "w" so that z is equal to: "w", "q" , "w", "r" ,
 "q".
 
 	> z <- factor(c("p", "q", "p", "r", "q"))
@@ -62,8 +56,7 @@ write an R expression that will change the level "p" to "w" so that z is equal t
 
 
 
-Exercise 5
-
+### Exercise 5
 If:
 s1 <- factor(sample(letters, size=5, replace=TRUE)) and
 s2 <- factor(sample(letters, size=5, replace=TRUE)),
@@ -84,8 +77,7 @@ write an R expression that will concatenate s1 and s2 in a single factor with 10
 
 
 
-Exercise 6
-Consider the iris data set in R. Write an R expression that will ‘cut’ the Sepal.Length variable and create the following
+### Exercise 6 Consider the iris data set in R. Write an R expression that will ‘cut’ the Sepal.Length variable and create the following
 factor with five levels.
 (4.3, 5.02] (5.02, 5.74] (5.74, 6.46] (6.46, 7.18] (7.18, 7.9]
 32 41 42 24 11
@@ -98,18 +90,14 @@ factor with five levels.
 
 
 
-Exercise 7
-Consider again the iris data set. Write an R expression that will generate a two-way frequency table with two rows and
-three colums. The rows should relate to Sepal.length (less than 5: TRUE or FALSE) and columns to Species, with the
-following output:
+# Exercise 7 Consider again the iris data set. Write an R expression that will generate a two-way frequency table with two rows and three colums. The rows should relate to Sepal.length (less than 5: TRUE or FALSE) and columns to Species, with the following output:
 setosa versicolor virginica
 FALSE 30 49 49
 TRUE 20 1 1
 
 
 
-Exercise 8
-Consider the factor responses <- factor(c("Agree", "Agree",
+# Exercise 8 Consider the factor responses <- factor(c("Agree", "Agree",
 "Strongly Agree", "Disagree", "Agree")), with the following
 output:
 [1] Agree Agree Strongly Agree Disagree Agree
@@ -123,13 +111,12 @@ following output:
 Levels: Strongly Agree Agree Disagree Strongly Disagree
 
 
-Exercise 9
-Let x <- data.frame(q=c(2, 4, 6), p=c("a", "b", "c")). Write an R statement that will replace levels a, b, c with labels
+# Exercise 9 Let x <- data.frame(q=c(2, 4, 6), p=c("a", "b", "c")). Write an R statement that will replace levels a, b, c with labels
 "fertiliser1", "fertliser2", "fertiliser3".
 
 
 
-Exercise 10
+# Exercise 10
 If x <- factor(c("high", "low", "medium", "high", "high", "low", "medium")), write an R expression that will provideunique numeric values for various levels of x with the
 following output:
 levels value
