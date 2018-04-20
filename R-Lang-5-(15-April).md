@@ -243,9 +243,9 @@ x=10
 
 1. Write a function which takes 2 inputs (data + number) and prints that many top rows from given data frame funcPrintTopRows(iris,20)
 
-	myfunctop20=function(mydatairis,myrows=20){
-	head(mydatairis,myrows) 
-	}
+`	myfunctop20=function(mydatairis,myrows=20){`
+	`head(mydatairis,myrows) `
+	`}`
 
 2. Write a function which takes 1 input as dataframe and prints all columns names and data types FuncPrintColInfo(iris)
 
