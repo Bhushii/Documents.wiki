@@ -297,7 +297,6 @@ FunLast3Cols(iris)
 
 
 6. Write a function taking 3 arguments and subset the data frame using if 
-
 	FunSubSet(iris,"species","setosa") species == setosa
 	FunSubSet(iris,"gear","setosa") => gear ==3
 
