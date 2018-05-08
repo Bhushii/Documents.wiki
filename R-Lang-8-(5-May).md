@@ -1,6 +1,6 @@
 5 May 2018
 
-[Linear Regression]
+### [Linear Regression]
 
 	> sunshine=c(1.9, 2.5, 3.2, 3.8, 4.7, 5.5, 5.9, 7.2)
 	> attendance=c(22, 33, 30, 42, 38, 49, 42, 55)
@@ -42,7 +42,6 @@
 	7      5.9         42 47.2104
 	8      7.2         55 54.1472
 	> abline(ConRegModel)
-
 
 
 
@@ -122,6 +121,7 @@
 	lstat    1.0000000 -0.7376627
 	medv    -0.7376627  1.0000000
 
+### [Help on Boston Data]
 	> ?Boston
 	starting httpd help server ... done
 
@@ -201,16 +201,14 @@
 	12   0.11747  12.5  7.87    0 0.5240 6.009  82.9  6.2267   5 311    15.2 396.90 13.27 18.9 23.4480052  24.0635196
 
 	> MAPE=mean(B1$APE)
-	> MedianAPE(B1$APE)
-	Error in MedianAPE(B1$APE) : could not find function "MedianAPE"
-	> MedianAPE=median(B1$APE)
-	> cor(B1$medv,B1$predmedv)
-	[1] 0.7991005
 	> MAPE
 	[1] 27.95486
+
+	> MedianAPE=median(B1$APE)
 	> MedianAPE
 	[1] 21.15484
-	> 
 
+	> cor(B1$medv,B1$predmedv)
+	[1] 0.7991005
 
 
