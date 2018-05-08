@@ -1,5 +1,5 @@
-A. [SAMPLING THEORY]
-Not all cam be tested. Random selection of few of them represents the whole population
+### A. [SAMPLING THEORY]
+Not all can be tested. Random selection of few of them represents the whole population
 
 	> SampleWithR=sample(1:nrow(Orange),size=10,replace=TRUE) 
 	> SampleWithR
@@ -37,7 +37,7 @@ Not all cam be tested. Random selection of few of them represents the whole popu
 	> 
 
 
-B. [Stratified Sampling ] sample every category with defined proportion
+### B. [Stratified Sampling ] sample every category with defined proportion
 
 	> install.packages("sampling")
 	Installing package into ‘C:/Users/Mau/Documents/R/win-library/3.4’
@@ -90,7 +90,7 @@ Strata => group
 	prob => 
 
 
-[Hypothesis Testing]
+### [Hypothesis Testing]
 
 Step 1. H.(NULL Hypothesis) => Defining/assuming something is true => u(v)=1mm^3
 
@@ -104,7 +104,7 @@ Step 5. Accept or Reject H. based on P_value
 
 
 
-[Probability]
+### [Probability]
 P(head) = 1/2
 P(dice) = 1/6
 P(dice even) = 3/6
