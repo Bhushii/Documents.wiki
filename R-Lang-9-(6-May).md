@@ -1,6 +1,6 @@
 6 May 2018
 
-### DEFINE MODEL USING medv and lstat 
+### [DEFINE MODEL USING medv and lstat]
 
 	> BostonRegModel=lm(medv~rm + lstat, data=Boston)
 	> BostonRegModel
@@ -60,7 +60,7 @@
 		-1.3583       5.0948      -0.6424  
 
 
-### DEFINE MODEL WITH ALL COLUMNS
+### [DEFINE MODEL WITH ALL COLUMNS]
 
 	> BostonRegModel=lm(medv~.,data=Boston)
 	> BostonRegModel
@@ -181,7 +181,7 @@
 	Multiple R-squared:  0.7406,    Adjusted R-squared:  0.7348 
 	F-statistic: 128.2 on 11 and 494 DF,  p-value: < 2.2e-16
 
-### DATA SAMPLE
+### [DATA SAMPLE]
 
 	> sampleIndex=sample(1:nrow(Boston),size=0.7*nrow(Boston),replace=FALSE) 
 	> BostonTraining=Boston[sampleIndex, ]
