@@ -1,4 +1,4 @@
-[shiny] free library for charts and graphs
+### [shiny] free library for charts and graphs
 
 	x=c(10,20,30,40,50)
 	> y=c(100,200,300,400,500)
@@ -12,7 +12,6 @@
 	> y=c(100,200,300,400,500)
 	> plot(x,y)
 	> 
-
 
 
 
@@ -46,11 +45,11 @@ Set the backgrpund of the graph
 	> plot(mtcars$disp,mtcars$mpg)
 
 
-Scatter Plot - against 2 continues variables
+### Scatter Plot - against 2 continues variables
 	plot(mtcars$disp,mtcars$hp)
 	plot(mtcars[,c("mpg","hp","disp")])
 	
-Histogram Plot - single parameter - distribution in the whole data
+### Histogram Plot - single parameter - distribution in the whole data
 	hist(mtcars$mpg)
 
 Barplot
